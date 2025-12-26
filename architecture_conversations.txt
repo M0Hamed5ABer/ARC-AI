@@ -1,0 +1,50 @@
+
+========================================
+سؤال: كم تبعاد الباب
+مصدر: 📚 قاعدة المعرفة
+إجابة: 🚪 Door Dimensions:
+  • interior: Height: 2.1m, Width: 0.9m, Thickness: 3.5cm
+  • main: Height: 2.2m, Width: 1.0m, Thickness: 4cm
+  • bathroom: Height: 2.0m, Width: 0.8m, Thickness: 3cm
+
+========================================
+سؤال: ابعاد الباب كام
+مصدر: 📚 قاعدة المعرفة
+إجابة: 🚪 Door Dimensions:
+  • interior: Height: 2.1m, Width: 0.9m, Thickness: 3.5cm
+  • main: Height: 2.2m, Width: 1.0m, Thickness: 4cm
+  • bathroom: Height: 2.0m, Width: 0.8m, Thickness: 3cm
+
+========================================
+سؤال: والشباك
+مصدر: 🤖 النموذج الذكي
+إجابة: عليه والشباك
+
+========================================
+سؤال: ابعاد الشباك كام
+مصدر: 🤖 النموذج الذكي
+إجابة: A question is not a question about the truth of the question.
+Question #1:
+Question #2:
+Question #3:
+Question #4:
+Question #5:
+Question #6:
+
+========================================
+سؤال: the dimention of window
+مصدر: 📚 قاعدة المعرفة
+إجابة: 🪟 Windows:
+  • living_room: 1.5m × 1.2m (Aluminum, Double-glazed)
+  • bedroom: 1.2m × 0.9m (UPVC, Casement)
+  • kitchen: 1.2m × 0.9m (Aluminum, Sliding)
+
+========================================
+سؤال: your name?
+مصدر: 🤖 النموذج الذكي
+إجابة: I am a former public servant.
+
+========================================
+سؤال: what is your name
+مصدر: 🤖 النموذج الذكي
+إجابة: 
